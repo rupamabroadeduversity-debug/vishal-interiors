@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
-import { Menu, X, MapPin } from 'lucide-react';
-import { navLinks } from '../data';
+import { Menu, X, Palette } from 'lucide-react';
+import { navLinks, businessDetails } from '../data';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Navbar = () => {
@@ -20,14 +20,14 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-700 to-emerald-900 flex items-center justify-center text-white shadow-lg">
-              <MapPin size={22} />
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-accent to-accent-light flex items-center justify-center text-primary shadow-lg">
+              <Palette size={20} />
             </div>
             <div className="leading-tight">
-              <span className={`font-heading font-bold text-lg md:text-xl block ${scrolled ? 'text-slate-800' : 'text-slate-800'}`}>
-                Krishna Pada <span className="text-emerald-700">Mandal</span>
+              <span className="font-heading font-bold text-lg md:text-xl block text-accent">
+                Vishal <span className="text-primary">Interiors</span>
               </span>
-              <span className="text-xs text-amber-600 font-medium tracking-wide hidden sm:block">South Kolkata Property Advisor</span>
+              <span className="text-xs text-primary-dark font-medium tracking-wide hidden sm:block">Durgapur · Since 2004</span>
             </div>
           </div>
 
@@ -37,16 +37,16 @@ const Navbar = () => {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-slate-600 hover:text-emerald-700 font-medium transition-colors text-sm"
+                className="text-slate-600 hover:text-primary font-medium transition-colors text-sm"
               >
                 {link.name}
               </a>
             ))}
             <a
               href="#contact"
-              className="px-6 py-2.5 rounded-full bg-emerald-800 text-white font-medium hover:bg-amber-600 transition-colors shadow-md hover:shadow-xl text-sm"
+              className="px-6 py-2.5 rounded-full bg-accent text-white font-medium hover:bg-primary hover:text-accent transition-all duration-300 shadow-md hover:shadow-xl text-sm"
             >
-              Book Consultation
+              Book Free Consultation
             </a>
           </div>
 
@@ -54,7 +54,7 @@ const Navbar = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="p-2 text-slate-600 hover:text-emerald-700 focus:outline-none"
+              className="p-2 text-slate-600 hover:text-primary focus:outline-none"
             >
               {isOpen ? <X size={28} /> : <Menu size={28} />}
             </button>
@@ -69,7 +69,7 @@ const Navbar = () => {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            className="md:hidden absolute top-full left-0 w-full bg-white/98 backdrop-blur-md border-t border-slate-200"
+            className="md:hidden absolute top-full left-0 w-full bg-white/98 backdrop-blur-md border-t border-slate-100"
           >
             <div className="px-4 pt-2 pb-6 space-y-4 flex flex-col shadow-2xl">
               {navLinks.map((link) => (
@@ -77,7 +77,7 @@ const Navbar = () => {
                   key={link.name}
                   href={link.href}
                   onClick={() => setIsOpen(false)}
-                  className="block px-3 py-2 text-base font-medium text-slate-700 hover:text-emerald-700 hover:bg-emerald-50 rounded-lg transition-colors"
+                  className="block px-3 py-2 text-base font-medium text-slate-700 hover:text-primary hover:bg-primary-light rounded-lg transition-colors"
                 >
                   {link.name}
                 </a>
@@ -85,9 +85,9 @@ const Navbar = () => {
               <a
                 href="#contact"
                 onClick={() => setIsOpen(false)}
-                className="block text-center mt-4 px-6 py-3 rounded-full bg-emerald-800 text-white font-medium shadow-md hover:bg-amber-600 transition-colors"
+                className="block text-center mt-4 px-6 py-3 rounded-full bg-accent text-white font-medium shadow-md hover:bg-primary hover:text-accent transition-colors"
               >
-                Book Consultation
+                Book Free Consultation
               </a>
             </div>
           </motion.div>

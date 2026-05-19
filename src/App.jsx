@@ -12,7 +12,7 @@ import { businessDetails } from './data';
 
 function App() {
   return (
-    <div className="min-h-screen bg-slate-50 font-sans text-slate-800">
+    <div className="min-h-screen bg-primary-light/20 font-sans text-slate-800">
       <Navbar />
       <main>
         <Hero />

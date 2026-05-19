@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { MapPin, Phone, Clock, MessageCircle } from 'lucide-react';
+import { MapPin, Phone, Clock, MessageCircle, Mail } from 'lucide-react';
 import { businessDetails } from '../data';
 
 const Contact = () => {
@@ -8,10 +8,10 @@ const Contact = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-emerald-700 font-semibold tracking-wide uppercase mb-3">Get in Touch</h2>
-          <h3 className="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Schedule Your Property Consultation</h3>
-          <p className="text-lg text-slate-600">
-            Whether you're buying, selling, or just exploring options — a simple call or WhatsApp message is all it takes to get started.
+          <h2 className="text-primary-dark font-semibold tracking-wide uppercase mb-3">Get in Touch</h2>
+          <h3 className="text-3xl md:text-4xl font-bold text-accent mb-4 font-heading">Book Free Interior Consultation</h3>
+          <p className="text-lg text-slate-600 leading-relaxed">
+            Get in touch with us to schedule a site inspection, discuss design layouts, or receive a customized budget estimate for your project.
           </p>
         </div>
 
@@ -26,41 +26,57 @@ const Contact = () => {
           >
             <div className="space-y-8">
               <div className="flex gap-5">
-                <div className="w-14 h-14 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-700 flex-shrink-0 border border-emerald-100">
+                <div className="w-14 h-14 rounded-2xl bg-primary-light flex items-center justify-center text-primary-dark flex-shrink-0 border border-primary-light/50 shadow-inner">
                   <Phone size={26} />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-slate-900 mb-1">Call / WhatsApp</h4>
+                  <h4 className="text-lg font-bold text-accent mb-1 font-heading">Call / WhatsApp</h4>
                   <a
                     href={`tel:${businessDetails.phone}`}
-                    className="text-slate-600 hover:text-emerald-700 transition-colors text-lg font-medium"
+                    className="text-slate-600 hover:text-primary transition-colors text-lg font-semibold"
                   >
                     {businessDetails.phone}
                   </a>
-                  <p className="text-sm text-slate-400 mt-0.5">A direct line — no gatekeepers, no waiting rooms.</p>
+                  <p className="text-sm text-slate-400 mt-0.5 font-medium">Direct line to Vishal Interior Designer.</p>
                 </div>
               </div>
 
               <div className="flex gap-5">
-                <div className="w-14 h-14 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-700 flex-shrink-0 border border-emerald-100">
+                <div className="w-14 h-14 rounded-2xl bg-primary-light flex items-center justify-center text-primary-dark flex-shrink-0 border border-primary-light/50 shadow-inner">
+                  <Mail size={26} />
+                </div>
+                <div>
+                  <h4 className="text-lg font-bold text-accent mb-1 font-heading">Email Address</h4>
+                  <a
+                    href={`mailto:${businessDetails.email}`}
+                    className="text-slate-600 hover:text-primary transition-colors text-lg font-semibold"
+                  >
+                    {businessDetails.email}
+                  </a>
+                  <p className="text-sm text-slate-400 mt-0.5 font-medium">Send us your floor plan or requirements via email.</p>
+                </div>
+              </div>
+
+              <div className="flex gap-5">
+                <div className="w-14 h-14 rounded-2xl bg-primary-light flex items-center justify-center text-primary-dark flex-shrink-0 border border-primary-light/50 shadow-inner">
                   <MapPin size={26} />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-slate-900 mb-1">Serving Area</h4>
-                  <p className="text-slate-600">{businessDetails.address}</p>
-                  <p className="text-slate-600">{businessDetails.city}</p>
-                  <p className="text-sm text-slate-400 mt-1">Ballygunge · Dover Lane · Lansdowne · Gariahat</p>
+                  <h4 className="text-lg font-bold text-accent mb-1 font-heading">Our Studio Address</h4>
+                  <p className="text-slate-600 font-medium">{businessDetails.address}</p>
+                  <p className="text-slate-600 font-medium">{businessDetails.city}</p>
+                  <p className="text-sm text-slate-400 mt-1 font-medium">Muchipara · City Center · Benachity · Bidhan Nagar</p>
                 </div>
               </div>
 
               <div className="flex gap-5">
-                <div className="w-14 h-14 rounded-2xl bg-emerald-50 flex items-center justify-center text-emerald-700 flex-shrink-0 border border-emerald-100">
+                <div className="w-14 h-14 rounded-2xl bg-primary-light flex items-center justify-center text-primary-dark flex-shrink-0 border border-primary-light/50 shadow-inner">
                   <Clock size={26} />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-slate-900 mb-1">Availability</h4>
-                  <p className="text-slate-600">{businessDetails.hours}</p>
-                  <p className="text-sm text-slate-400 mt-0.5">Response times are fast — typically within the hour.</p>
+                  <h4 className="text-lg font-bold text-accent mb-1 font-heading">Working Hours</h4>
+                  <p className="text-slate-600 font-medium">{businessDetails.hours}</p>
+                  <p className="text-sm text-slate-400 mt-0.5 font-medium">Open throughout the week for consultations.</p>
                 </div>
               </div>
             </div>
@@ -72,7 +88,7 @@ const Contact = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 id="contact-whatsapp-cta"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-emerald-700 text-white font-bold hover:bg-emerald-800 transition-colors shadow-lg hover:shadow-emerald-500/30 text-lg"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition-all duration-300 shadow-lg hover:shadow-emerald-500/20 text-lg"
               >
                 <MessageCircle size={22} />
                 Chat on WhatsApp
@@ -80,15 +96,15 @@ const Contact = () => {
               <a
                 href={`tel:${businessDetails.phone}`}
                 id="contact-call-cta"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-amber-500 text-white font-bold hover:bg-amber-600 transition-colors shadow-lg text-lg"
+                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-accent text-white font-bold hover:bg-primary hover:text-accent transition-all duration-300 shadow-lg text-lg"
               >
                 <Phone size={22} />
-                Call Now
+                Call Studio
               </a>
             </div>
           </motion.div>
 
-          {/* Map Integration — South Kolkata / Rash Behari */}
+          {/* Map Integration — Durgapur Muchipara */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -97,7 +113,7 @@ const Contact = () => {
             className="relative h-[420px] lg:h-auto rounded-3xl overflow-hidden shadow-2xl bg-slate-100 border border-slate-200"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14736.223075210287!2d88.35!3d22.52!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271c9e5c6a8e5%3A0x5a6d4bde2b8c54a2!2sRash%20Behari%20Avenue%2C%20Kolkata%2C%20West%20Bengal!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=Vishal%20Interior%20Designer%20Durgapur%20Muchipara&t=&z=15&ie=UTF8&iwloc=&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -105,7 +121,7 @@ const Contact = () => {
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="absolute inset-0 w-full h-full"
-              title="Rash Behari Avenue, South Kolkata"
+              title="Vishal Interior Designer, Muchipara, Durgapur"
             ></iframe>
           </motion.div>
 

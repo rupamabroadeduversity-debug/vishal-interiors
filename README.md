@@ -1,10 +1,10 @@
-# Krishna-pada-real-estate
+# Vishal Interior Designer Durgapur Mockup
 
-A premium, modernised real estate consultancy website mockup built for **Krishna Pada Mandal (South Kolkata Property Advisor)**.
+A premium, modern portfolio and lead capture website mockup built for **Vishal Interior Designer Durgapur**.
 
 ## Key Features
-- **Sophisticated Design System:** Rich Emerald Green and Amber Gold brand accents matching a high-trust local advisor.
-- **Ambient Media Integration:** Integrated high-quality ambient looping video showcasing elegant interior design.
-- **Localized South Kolkata Targeting:** Dedicated locality grids and copy for Rash Behari Avenue, Dover Lane, Ballygunge, Lansdowne, and Gariahat.
-- **Responsive Architecture:** Fully responsive layouts with premium glassmorphism navigation and interactive sections (Framer Motion).
-- **Direct Engagement CTAs:** One-click direct calling and WhatsApp consultation scheduling.
+- **Sophisticated Design System:** Rich luxury Gold and dark Charcoal brand accents matching a high-end interior designer and carpentry firm.
+- **Ambient Media Integration:** Integrated high-quality ambient looping video showcasing elegant interior design work.
+- **Localized Durgapur Targeting:** Dedicated service highlights, studio address on Jadabendra Panja Ave (Muchipara), and custom localization for Muchipara, City Center, Benachity, and Bidhan Nagar.
+- **Responsive Architecture:** Fully responsive React layouts with smooth animations (Framer Motion) and premium glassmorphic visual cues.
+- **Direct Engagement CTAs:** Integrated click-to-call, email, and floating WhatsApp lead capture buttons.
